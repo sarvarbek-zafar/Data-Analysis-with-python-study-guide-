@@ -2,3 +2,5 @@ natijalar/
 __pycache__/
 .ipynb_checkpoints/
 *.pyc
+chinook.sqlite
+dokon.db.local
