@@ -4,3 +4,4 @@ __pycache__/
 *.pyc
 chinook.sqlite
 dokon.db.local
+/matn_yordamchi.py
