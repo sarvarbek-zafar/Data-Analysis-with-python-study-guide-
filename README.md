@@ -26,6 +26,8 @@ notebook to'g'ri keladi.
 | 16 | EDA va belgilar muhandisligi | Kaliforniya uy-joylari | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sarvarbek-zafar/Data-Analysis-with-python-study-guide-/blob/main/amaliyot/16_eda_fe.ipynb) | [yechim](yechimlar/16_eda_fe_yechim.ipynb) |
 | 17 | Real ma'lumotlar va yakuniy loyiha | AQSh ismlari 1880–2010, USDA, FEC | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sarvarbek-zafar/Data-Analysis-with-python-study-guide-/blob/main/amaliyot/17_real_loyihalar.ipynb) | [yechim](yechimlar/17_real_loyihalar_yechim.ipynb) |
 
+Chop etish yoki oflayn o'qish uchun har bir amaliyot notebookining PDF nusxasi [`pdf/`](pdf/) papkasida.
+
 Notebookni ochish uchun **Open in Colab** tugmasini bosing: hech narsa o'rnatish shart emas,
 ma'lumotlar internetdan avtomatik yuklanadi.
 
